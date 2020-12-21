@@ -9,6 +9,7 @@
 
 AI
 * Weapons of Math Destruction - Good primer but bias version of societal impacts to AI
+* AI Superpowers - Good overview and discussion of geopolitics China v USA
 * On Intelligence
 * Prediction Machines
 * FIRE - seemed bias, do not recommend
