@@ -1,13 +1,16 @@
-# Financial Crisis of 07/08
+## Financial Crisis of '07/08
 * To Big To Fail
 * The Big Short Book
 * All the Devils Are Here: The Hidden History of the Financial Crisis
 
-# Trading and Markets
+## Trading and Markets
 * Flash Boys: A Wall Street Revolt - Very biased, but explains HFT well
 * The Spider Network - Great story of criminal methods used to manipulate LIBOR
 
-AI
+## Money
+* Before Babylon, Beyond Bitcoin: From Money That We Understand to Money That Understands Us - Really good book to better understand currency
+
+## AI
 * Weapons of Math Destruction - Good primer but bias version of societal impacts to AI
 * AI Superpowers - Good overview and discussion of geopolitics China v USA
 * On Intelligence
