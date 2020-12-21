@@ -1,0 +1,20 @@
+# Financial Crisis of 07/08
+* To Big To Fail
+* The Big Short Book
+* All the Devils Are Here: The Hidden History of the Financial Crisis
+
+# Trading and Markets
+* Flash Boys: A Wall Street Revolt - Very biased, but explains HFT well
+* The Spider Network - Great story of criminal methods used to manipulate LIBOR
+
+AI
+* Weapons of Math Destruction - Good primer but bias version of societal impacts to AI
+* On Intelligence
+* Prediction Machines
+* FIRE - seemed bias, do not recommend
+
+Leadership:
+* The Five Dysfunctions of a Team
+* Lincoln on Leadership
+* Outliers
+
