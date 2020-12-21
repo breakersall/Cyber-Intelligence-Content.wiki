@@ -1,0 +1,2 @@
+* The Perfect Weapon on HBO
+* The New York Times Presents via FX - The Teenager Who Hacked Twitter(S1E5) - also on hulu https://www.hulu.com/series/the-new-york-times-presents-f22278d1-ef56-40e8-9227-af3a029ca6f4
