@@ -7,8 +7,9 @@
 * Count down to Zero Day - Geopolitical 
 * Cyberspies: The Secret History of Surveillance  - Geopolitical 
 * Cuckoo's Egg - Geopolitical
+* Russians Among Us
 
 # Criminal
 * KingPin
-* American King Pin
+* American KingPin
 * Spam Nation
