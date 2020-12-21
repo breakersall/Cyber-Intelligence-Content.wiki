@@ -12,10 +12,11 @@ AI
 * AI Superpowers - Good overview and discussion of geopolitics China v USA
 * On Intelligence
 * Prediction Machines
-* FIRE - seemed bias, do not recommend
+* The Big Nine - seemed bias, do not recommend
 
 Leadership:
 * The Five Dysfunctions of a Team
 * Lincoln on Leadership
 * Outliers
+* Fire: Inexpensive, Restrained, And Elegant Methods Ignite Innovation
 
